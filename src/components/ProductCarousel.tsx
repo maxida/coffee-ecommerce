@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { ShoppingBag, Star } from 'lucide-react';
 
 // 1. Importamos las imágenes locales desde la carpeta assets
-import imgCafe1 from '../assets/imgCafe1.jpg'; // Asegúrate de que la extensión sea correcta (.jpg, .png, etc.)
+import imgCafe1 from '../assets/imgCafe1.jpg'; 
 import imgCafe2 from '../assets/imgCafe2.jpg';
 import imgCafe3 from '../assets/imgCafe3.jpg';
 import imgCafe4 from '../assets/imgCafe4.jpg';
@@ -53,7 +53,6 @@ const products: Product[] = [
     rating: 4.9,
     imageUrl: imgCafe4, 
   },
-
   {
     id: 5,
     name: 'Cafe del Valle Profundo (Torrado)',
@@ -83,7 +82,8 @@ const ProductCard = ({ product }: { product: Product }) => (
       <p className="text-gray-300 font-light leading-relaxed text-sm h-16 line-clamp-3">{product.description}</p>
     </div>
 
-    <div className="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-coffee-900/50">
+    {/* Contenedor de Precio y Estrellas con padding inferior para dar espacio al botón */}
+    <div className="flex items-center justify-between gap-2 mt-4 pt-4 border-t border-coffee-900/50 pb-16">
       <span className="text-3xl font-bold font-serif text-coffee-500">${product.price.toFixed(2)}</span>
       
       <div className="flex items-center gap-2">
@@ -96,8 +96,9 @@ const ProductCard = ({ product }: { product: Product }) => (
       </div>
     </div>
 
+    {/* Botón de la Bolsa de Compras Centrado Abajo */}
     <motion.button 
-      className="absolute bottom-6 right-6 p-4 rounded-full bg-coffee-500 text-coffee-900 shadow-lg group-hover:bg-white group-hover:text-coffee-900 transition-colors"
+      className="absolute bottom-6 left-1/2 -translate-x-1/2 p-4 rounded-full bg-coffee-500 text-coffee-900 shadow-lg group-hover:bg-white group-hover:text-coffee-900 transition-colors z-10"
       whileTap={{ scale: 0.9 }}
     >
       <ShoppingBag size={24} strokeWidth={2.5} />

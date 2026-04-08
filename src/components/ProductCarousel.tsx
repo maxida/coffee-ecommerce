@@ -7,6 +7,7 @@ import imgCafe1 from '../assets/imgCafe1.jpg'; // Asegúrate de que la extensió
 import imgCafe2 from '../assets/imgCafe2.jpg';
 import imgCafe3 from '../assets/imgCafe3.jpg';
 import imgCafe4 from '../assets/imgCafe4.jpg';
+import imgCafe5 from '../assets/imgCafe5.jpg';
 
 // Definimos la estructura de datos (TypeScript) para evitar errores de compilación
 interface Product {
@@ -51,6 +52,15 @@ const products: Product[] = [
     price: 49.90,
     rating: 4.9,
     imageUrl: imgCafe4, 
+  },
+
+  {
+    id: 5,
+    name: 'Cafe del Valle Profundo (Torrado)',
+    description: 'Variante tueste oscuro con mayor intensidad y cuerpo.',
+    price: 49.90,
+    rating: 4.9,
+    imageUrl: imgCafe5, 
   },
 ];
 
